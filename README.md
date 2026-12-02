@@ -19,6 +19,7 @@ npm run build
 
 - Landing page da marca Fibra Bruta e painel com navegação por 26 áreas.
 - Indicadores, listas, busca, filtros, formulários, detalhes, exportação CSV e persistência local no navegador.
+- Importação e migração lê em lote CSV, JSON, XML e TXT no próprio navegador (até 20 arquivos, 10 MB por arquivo e 50 MB no total), exibe uma prévia e permite baixar um CSV consolidado. A leitura não envia nem grava os arquivos no sistema.
 - Dados exclusivamente fictícios. Não inserir informações reais de assinantes nesta versão.
 - Integrações externas aparecem em modo de demonstração, sem conexão com gateways, RADIUS, OLT, WhatsApp, NFCom ou assinatura eletrônica.
 - O painel da primeira versão é um protótipo público e não implementa autenticação de produção. O banco D1 contém dados sintéticos e uma estrutura inicial multi-tenant; antes de receber dados reais, devem ser concluídos API autenticada, gestão de sessões, autorização por tenant e trilha de auditoria no servidor.
